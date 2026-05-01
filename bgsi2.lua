@@ -1,0 +1,3 @@
+local API_KEY = ...
+
+loadstring(game:HttpGet('https://raw.githubusercontent.com/ScriptifyHub/scriptify-menu/refs/heads/main/BubbleGumSimulatorInfinity.lua?nocache' .. math.random(1, 1000000)))(API_KEY)
